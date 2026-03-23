@@ -41,3 +41,7 @@ jar {
 
 // Define the main class for the application
 mainClassName = 'tutorial4.Main'
+
+application {
+    mainClass = 'tutorial4.Main'
+}
